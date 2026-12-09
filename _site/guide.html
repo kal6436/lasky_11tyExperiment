@@ -15,6 +15,7 @@
      <script type="module" src="js/is-land.js"></script>
 </head>
 <body>
+    
 
     
 
@@ -24,24 +25,28 @@
   <nav aria-label="Guide sections">
     <ul>
     
-      <li><a href="#why-vibe-security-matters">Why vibe security matters</a></li>
+      <li><a href="#what-is-vibe-code">What is Vibe Code?</a></li>
     
-      <li><a href="#where-to-start">Where to start</a></li>
-    
-      <li><a href="#solutions-to-make-secure-vibe-code">Solutions to Make Secure Vibe Code</a></li>
+      <li><a href="#debunking-vibe-safety">Debunking Vibe Safety</a></li>
     
       <li><a href="#source-library">Source Library</a></li>
     
-      <li><a href="#vibe-code-insecurities">Vibe Code Insecurities</a></li>
+      <li><a href="#common-vibe-dangers">Common Vibe Dangers</a></li>
     
-      <li><a href="#should-we-vibe-code">Should We Vibe Code?</a></li>
+      <li><a href="#why-vibe-security-matters">Why Vibe Security Matters</a></li>
+    
+      <li><a href="#if-you-re-new">If You&#39;re New</a></li>
+    
+      <li><a href="#further-learning">Further Learning</a></li>
+    
+      <li><a href="#library-of-sources">Library of Sources</a></li>
     
     </ul>
   </nav>
 
   
-  <section id="why-vibe-security-matters">
-    <h2>Why vibe security matters</h2>
+  <section id="what-is-vibe-code">
+    <h2>What is Vibe Code?</h2>
     
     <figure>
       <img src="img/introHero_MaksimKabakou.jpeg" alt="A row of blue locked locks with a larger red lock in between them that is unlocked.">
@@ -50,42 +55,29 @@
       
     </figure>
     
-    <p>Write a few sentences here that introduce your issue to a beginner. <strong>Markdown works</strong>
-in this part: <em>italics</em>, lists, and <a href="https://www.w3.org/WAI/fundamentals/accessibility-principles/">links to resources</a>.</p>
-<p>Each section should link to at least one resource and say why it's worth a reader's time.</p>
+    <p>Plain-language definition: describing what you want and letting an AI write the code, sometimes accepting it without careful review.
+Origin: the term was coined by Andrej Karpathy in February 2025.
+Cite:
+Wikipedia, &quot;Vibe coding&quot; (definition, origin, &quot;accepting code without thorough review&quot;).
+IBM, &quot;What is Vibe Coding?&quot; (plain-speech framing; tagged #whatIsIt and #beginner).
+Wix, &quot;How to vibe code a website&quot; (shows what a beginner's first experience looks like).</p>
+<p><a href="https://www.wix.com/blog/how-to-vibe-code-a-website">The Wix team has a great 9-step beginner's guide to vibe coding a website, if you want to see what a first vibe project looks like before you try one!</a></p>
 
   </section>
   
-  <section id="where-to-start">
-    <h2>Where to start</h2>
+  <section id="debunking-vibe-safety">
+    <h2>Debunking Vibe Safety</h2>
     
-    <p>A second section. Copy this file, rename it, and change the front matter to make another.</p>
-<h3>Headings in a section start at three hashes</h3>
-<ul>
-<li>One resource worth reading first</li>
-<li>One tool worth trying</li>
-</ul>
-<!--
-A second image inside a section is plain HTML. Don't indent the tags, and write
-HTML (not Markdown) between them. Delete the comment marks to use it:
-
-<figure>
-<img src="img/your-image.png" alt="Describe the image">
-<figcaption>Photo by Name, <a href="https://example.com">Source</a></figcaption>
-</figure>
--->
-
-  </section>
-  
-  <section id="solutions-to-make-secure-vibe-code">
-    <h2>Solutions to Make Secure Vibe Code</h2>
-    
-    <p>A fifth section.</p>
-<h3>Headings in a section start at three hashes</h3>
-<ul>
-<li>One resource worth reading first</li>
-<li>One tool worth trying</li>
-</ul>
+    <h3>Headings in a section start at three hashes</h3>
+<p>The AI is asked to make features work, and security is only added if you ask for it.
+Use an analogy, such as a house that looks finished but has no locks.
+Cite:
+Kaspersky 2026 (AI code as a rough draft; prompting tips).
+IBM, Bergmann, &quot;Vibe Coding Security Risks Aren't Like Ordinary Security Risks&quot; (the types of vulnerabilities are changing, not just their number).
+Veracode, &quot;We Asked 100+ AI Models to Write Code…&quot; (tagged #readMore; a likely source for evidence that models fail security tests, but read it first to get the exact numbers).
+Databricks, &quot;Passing the Security Vibe Check&quot; (red-team examples of real vulnerabilities).</p>
+<p><a href="https://www.databricks.com/blog/passing-security-vibe-check-dangers-vibe-coding">Shout-out to the Databricks team for sharing real examples from their own team, showcasing how vibe coding creates serious vulnerabilities, and paring them with prompt practices that help secure your projects.</a></p>
+<p><a href="https://www.ibm.com/think/insights/vibe-coding-security-risks">Dave Bergmann at IBM dives into why security problems in AI-written code are not expected even when you know the security basics explaining why these new code insecurities need to be addressed</a></p>
 
   </section>
   
@@ -101,32 +93,88 @@ HTML (not Markdown) between them. Delete the comment marks to use it:
 
   </section>
   
-  <section id="vibe-code-insecurities">
-    <h2>Vibe Code Insecurities</h2>
+  <section id="common-vibe-dangers">
+    <h2>Common Vibe Dangers</h2>
     
-    <p>A third section.</p>
-<h3>Headings in a section start at three hashes</h3>
-<ul>
-<li>One resource worth reading first</li>
-<li>One tool worth trying</li>
-</ul>
+    <p>Missing authentication and access controls, secrets in code, and risky dependencies.
+Cite:
+Kaspersky 2026.
+OX Security, &quot;Why 62% of AI-Generated Code Ships With Vulnerabilities.&quot; The headline number is a strong hook. Check the methodology before quoting it.
+Wired, Newman, &quot;Vibe Coding Is the New Open Source—in the Worst Way Possible&quot; (the comparison to risky open-source dependencies).
+DEV Community, &quot;The Hidden Dangers of Vibe Coding&quot; (an overview; the abstract mentions research on notable issues).</p>
+<p><a href="https://www.ibm.com/think/insights/vibe-coding-security-risks">Dave Bergmann at IBM dives into why security problems in AI-written code are not expected even when you know the security basics explaining why these new code insecurities need to be addressed</a></p>
 
   </section>
   
-  <section id="should-we-vibe-code">
-    <h2>Should We Vibe Code?</h2>
+  <section id="why-vibe-security-matters">
+    <h2>Why Vibe Security Matters</h2>
     
-    <p>A fourth section.</p>
-<h3>Headings in a section start at three hashes</h3>
-<ul>
-<li>One resource worth reading first</li>
-<li>One tool worth trying</li>
-</ul>
+    <p>More people are producing software, so more insecure software reaches the public.
+Cite:
+Kshetri &amp; Voas, &quot;Is Vibe Coding the Future of Software?&quot; (an academic overview covering nontechnical users, productivity, and security).
+Wired, Newman.
+Steve Wilson with Tim O'Reilly (video, #readMore). He is a pro-AI-coding voice who still warns about insecure code and dependencies, which makes him useful for balance.</p>
+<p><a href="https://www.ibm.com/think/insights/vibe-coding-security-risks">Steve Yegge joined Ben Lorica at O'Reilly for a live conversation on building secure code in the age of vibe coding. It's a good listen if you want an opinion that is not just trying to scare you off</a></p>
+
+  </section>
+  
+  <section id="if-you-re-new">
+    <h2>If You&#39;re New</h2>
+    
+    <p>Don't use vibe-coded apps for real user data or payments without review.
+Ask the AI for security explicitly, and have someone knowledgeable check the result.
+Keep the scope small.
+Cite:
+Kaspersky 2026 (written for non-technical creators and small teams).
+Nurbak, &quot;Is Vibe Coding Bad? Security Risks &amp; Checklist&quot; (a checklist).
+Security Journey, &quot;Secure Vibe Coding: Ship Fast Without the Security Risks.&quot;
+Packt, &quot;Application security essentials for Vibe coders&quot; (a 4-hour course; good as a &quot;learn more&quot; pointer).
+IBM, &quot;What Is Secure Coding?&quot; (a definition of secure coding).</p>
+<p><a href="https://www.kaspersky.com/blog/safer-vibe-coding-2026/55677/">The team at Kaspersky created a small-buisness focused guide for non-techy creators and very small teams, including configuration and prompting tips.</a></p>
+
+  </section>
+  
+  <section id="further-learning">
+    <h2>Further Learning</h2>
+    
+    <p>For curated tools and training, see the Awesome-Vibe-Security list [Vibe Security Academy 2026]. For moving from prototype to production-grade software, see Osmani [2025], Kim and Yegge [2025], and Kuligin [2026]. For securing AI-assisted workflows in particular, see Security Journey [2026].</p>
+<p><a href="https://github.com/vibsecurity/Awesome-Vibe-Security">The Vibe Security Academy runs Awesome-Vibe-Security on GitHub providing a curated list of tools, training, and resources for securing AI-generated code! Worthy of a bookmark if you want to keep exploring.</a></p>
+<p><a href="https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k">Thanks to Solobillions for putting eight scanners head to head. Their article acts as a guide to which one you should try first.</a></p>
+
+  </section>
+  
+  <section id="library-of-sources">
+    <h2>Library of Sources</h2>
+    
+    <p>final section
+include all references in zotero or link to zotero creatively</p>
 
   </section>
   
 </main>
 
+
+    <strong>Page last updated:</strong>
+
+  <time class="fmt-date" datetime="2026-10-29T15:52:27-04:00">2026-10-29T15:52:27-04:00</time>
+
+&middot;
+<strong>Site last built:</strong>
+<time class="fmt-date" datetime="2026-12-07T06:29:01.752Z">2026-12-07T06:29:01.752Z</time>
+
+<is-land on:visible>
+  <template data-island>
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short"
+      });
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+      });
+    </script>
+  </template>
+</is-land>
     
 </body>
 </html>
