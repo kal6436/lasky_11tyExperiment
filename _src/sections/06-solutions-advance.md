@@ -1,6 +1,6 @@
 ---
-title: Source Library
-order: 2
+title: Solutions
+order: 6
 ---
 Security focused prompting practices can reduce risk. Remember to always verify, don’t trust what an AI has generated.
 
