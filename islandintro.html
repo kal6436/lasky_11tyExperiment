@@ -10,14 +10,28 @@
            minimum-scale=1.0">
      <meta http-equiv="X-UA-Compatible" 
            content="ie=edge">
-     <title>Kylie's First 11ty Project!</title>
+     <title>Island Intro</title>
+     <meta name="description" content="A guide to security risks when AI generating code">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
      <link rel="stylesheet" href="css/style.css">
+     <script src="https://kit.fontawesome.com/a9792f4538.js" crossorigin="anonymous"></script>
      <script type="module" src="js/is-land.js"></script>
 </head>
 <body>
-    
-
-    <is-land on:visible>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="/">Home</a>
+      <a href="/gallery-auto.html">Gallery</a>
+      <a href="/three.html">3D Demo</a>
+    </nav>
+  </div>
+</header>
+    <main id="main-content" class="page-shell">
+      <is-land on:visible>
   <div id="counter" v-scope="{ count: 0 }">
     <p>Count: <span v-text="count"></span></p>
     <button @click="count++">Add one</button>
@@ -29,28 +43,43 @@
     </script>
   </template>
 </is-land>
-
-    <strong>Page last updated:</strong>
-
-  <time class="fmt-date" datetime="2026-11-12T11:14:32-05:00">2026-11-12T11:14:32-05:00</time>
-
-&middot;
-<strong>Site last built:</strong>
-<time class="fmt-date" datetime="2026-12-09T06:03:31.259Z">2026-12-09T06:03:31.259Z</time>
-
-<is-land on:visible>
-  <template data-island>
-    <script type="module">
-      const fmt = new Intl.DateTimeFormat(undefined, {
-        dateStyle: "medium",
-        timeStyle: "short"
-      });
-      document.querySelectorAll("time.fmt-date").forEach((el) => {
-        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
-      });
-    </script>
-  </template>
-</is-land>
+    </main>
+    <footer class="site-footer">
+  <div class="footer-meta">
+    <div>
+    <span class="footerbrand">
+    <a href="https://github.com/kal6436/lasky_11tyExperiment"><i class="fab fa-github"></i> See code on GitHub</a>
+  </span>
+  <span>
+      <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a>
+    </span>
+    </div>
+    <div><span><strong>Page last updated:</strong>
+      
+        <time class="fmt-date" datetime="2026-11-12T11:14:32-05:00">2026-11-12T11:14:32-05:00</time>
+      
+    </span>
+    <span><strong>Site last built:</strong>
+      <time class="fmt-date" datetime="2026-12-11T05:15:36.655Z">2026-12-11T05:15:36.655Z</time>
+    </span>
+    </div>
     
+
+  </div>
+
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+</footer>
 </body>
 </html>
