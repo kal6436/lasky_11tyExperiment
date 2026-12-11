@@ -1,23 +1,39 @@
-<strong>Page last updated:</strong>
-{% if gitLastCommit %}
-  <time class="fmt-date" datetime="{{ gitLastCommit }}">{{ gitLastCommit }}</time>
-{% else %}
-  <em>not yet committed</em>
-{% endif %}
-&middot;
-<strong>Site last built:</strong>
-<time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
+<footer class="site-footer">
+  <div class="footer-meta">
+    <div>
+    <span class="footerbrand">
+    <a href="https://github.com/kal6436/lasky_11tyExperiment"><i class="fab fa-github"></i> See code on GitHub</a>
+  </span>
+  <span>
+      <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a>
+    </span>
+    </div>
+    <div><span><strong>Page last updated:</strong>
+      {% if gitLastCommit %}
+        <time class="fmt-date" datetime="{{ gitLastCommit }}">{{ gitLastCommit }}</time>
+      {% else %}
+        <em>not yet committed</em>
+      {% endif %}
+    </span>
+    <span><strong>Site last built:</strong>
+      <time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
+    </span>
+    </div>
+    
 
-<is-land on:visible>
-  <template data-island>
-    <script type="module">
-      const fmt = new Intl.DateTimeFormat(undefined, {
-        dateStyle: "medium",
-        timeStyle: "short"
-      });
-      document.querySelectorAll("time.fmt-date").forEach((el) => {
-        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
-      });
-    </script>
-  </template>
-</is-land>
+  </div>
+
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+</footer>

@@ -1,0 +1,289 @@
+[
+  {
+    "id": "apiiro-4x-velocity",
+    "authors": "",
+    "title": "4x Velocity, 10x Vulnerabilities: AI Coding Assistants Are Shipping More Risks",
+    "container": "",
+    "publisher": "",
+    "published": "",
+    "accessed": "2026-12-09",
+    "url": "https://apiiro.com/blog/4x-velocity-10x-vulnerabilities-ai-coding-assistants-are-shipping-more-risks"
+  },
+  {
+    "id": "barin-2025",
+    "authors": "Cristian Doru Barin",
+    "title": "Vibe Coding with Windsurf: Web Design with No Code for Beginners",
+    "container": "",
+    "publisher": "Packt Publishing",
+    "published": "2025",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1530940838",
+    "catalog": true
+  },
+  {
+    "id": "bergmann-ibm-2026",
+    "authors": "Dave Bergmann",
+    "title": "Vibe Coding Security Risks Aren't Like Ordinary Security Risks",
+    "container": "",
+    "publisher": "IBM",
+    "published": "2026-06-18",
+    "accessed": "2026-09-02",
+    "url": "https://www.ibm.com/think/insights/vibe-coding-security-risks"
+  },
+  {
+    "id": "delgado-nurbak-2026",
+    "authors": "Fabian Delgado",
+    "title": "Is Vibe Coding Bad? Security Risks & Checklist (2026)",
+    "container": "Nurbak",
+    "publisher": "",
+    "published": "2026-06-22",
+    "accessed": "2026-10-08",
+    "url": "https://nurbak.com/en/blog/vibe-coding-security/"
+  },
+  {
+    "id": "devto-hidden-dangers",
+    "authors": "",
+    "title": "The Hidden Dangers of Vibe Coding",
+    "container": "DEV Community",
+    "publisher": "",
+    "published": "2025-03-19",
+    "accessed": "2026-09-02",
+    "url": "https://dev.to/pachilo/the-hidden-dangers-of-vibe-coding-3ifi"
+  },
+  {
+    "id": "wix-vibe-code-website",
+    "authors": "",
+    "title": "How to Vibe Code a Website: 9-Step Beginner's Guide",
+    "container": "",
+    "publisher": "",
+    "published": "",
+    "accessed": "2026-09-02",
+    "url": "https://www.wix.com/blog/how-to-vibe-code-a-website"
+  },
+  {
+    "id": "devto-security-scanners",
+    "authors": "",
+    "title": "I Tested Every Vibe Coding Security Scanner (2026). Here's What Actually Works.",
+    "container": "DEV Community",
+    "publisher": "",
+    "published": "2026-03-24",
+    "accessed": "2026-10-08",
+    "url": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"
+  },
+  {
+    "id": "kaspersky-safer-vibe-coding",
+    "authors": "",
+    "title": "A Practical Guide to Secure Vibe-Coding for Small Businesses",
+    "container": "",
+    "publisher": "Kaspersky",
+    "published": "2026-04-28",
+    "accessed": "2026-09-10",
+    "url": "https://www.kaspersky.com/blog/safer-vibe-coding-2026/55677/"
+  },
+  {
+    "id": "kim-yegge-amodei-2025",
+    "authors": "Gene Kim, Steve Yegge, and Dario Amodei",
+    "title": "Vibe Coding: Building Production-Grade Software with GenAI, Chat, Agents, and Beyond",
+    "container": "",
+    "publisher": "IT Revolution",
+    "published": "2025",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1531987508",
+    "catalog": true
+  },
+  {
+    "id": "kshetri-voas-2026",
+    "authors": "Nir Kshetri and Jeffrey Voas",
+    "title": "Is Vibe Coding the Future of Software?",
+    "container": "",
+    "publisher": "",
+    "published": "",
+    "accessed": "2026-09-10",
+    "url": "https://www.computer.org/csdl/magazine/co/2026/03/11404330/2egupD6sL1C"
+  },
+  {
+    "id": "kuligin-2026",
+    "authors": "Leonid Kuligin",
+    "title": "Architecting Generative AI Applications: Build, Deploy, and Scale Production-Ready Generative AI Systems with LLMOps Best Practices",
+    "container": "",
+    "publisher": "Packt Publishing",
+    "published": "2026",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1578999611",
+    "catalog": true
+  },
+  {
+    "id": "lorica-yegge-2025",
+    "authors": "Ben Lorica and Steve Yegge",
+    "title": "Generative AI in the Real World: Vibe Coding with Steve Yegge",
+    "container": "",
+    "publisher": "O'Reilly Media",
+    "published": "2025",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1514302554",
+    "catalog": true
+  },
+  {
+    "id": "newman-wired-2025",
+    "authors": "Lily Hay Newman",
+    "title": "Vibe Coding Is the New Open Source—in the Worst Way Possible",
+    "container": "Wired",
+    "publisher": "",
+    "published": "2025-10-06",
+    "accessed": "2026-09-02",
+    "url": "https://www.wired.com/story/vibe-coding-is-the-new-open-source/"
+  },
+  {
+    "id": "oreilly-wilson-2025",
+    "authors": "Tim O'Reilly and Steve Wilson",
+    "title": "Building Secure Code in the Age of Vibe Coding: Steve Wilson Live with Tim O'Reilly",
+    "container": "",
+    "publisher": "O'Reilly Media",
+    "published": "2025",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1523102696",
+    "catalog": true
+  },
+  {
+    "id": "osmani-2025",
+    "authors": "Addy Osmani",
+    "title": "Beyond Vibe Coding",
+    "container": "",
+    "publisher": "O'Reilly Media",
+    "published": "2025",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1533704936",
+    "catalog": true
+  },
+  {
+    "id": "ox-security-62-percent",
+    "authors": "OX Security",
+    "title": "Vibe Coding Security: Why 62% of AI-Generated Code Ships with Vulnerabilities",
+    "container": "OX Security",
+    "publisher": "",
+    "published": "2026-05-27",
+    "accessed": "2026-09-10",
+    "url": "https://www.ox.security/blog/vibe-coding-security/"
+  },
+  {
+    "id": "databricks-vibe-check",
+    "authors": "",
+    "title": "Passing the Security Vibe Check: The Dangers of Vibe Coding",
+    "container": "Databricks",
+    "publisher": "",
+    "published": "2025-08-12",
+    "accessed": "2026-09-10",
+    "url": "https://www.databricks.com/blog/passing-security-vibe-check-dangers-vibe-coding"
+  },
+  {
+    "id": "securityjourney-secure-vibe-coding",
+    "authors": "",
+    "title": "Secure Vibe Coding: Ship Fast Without the Security Risks",
+    "container": "",
+    "publisher": "",
+    "published": "2026-02-18",
+    "accessed": "2026-09-10",
+    "url": "https://www.securityjourney.com/post/secure-vibe-coding-how-to-use-ai-to-write-code-without-shipping-vulnerabilities"
+  },
+  {
+    "id": "dx-ai-impact-q4",
+    "authors": "",
+    "title": "State of AI Impact in Engineering: Q4 Report",
+    "container": "",
+    "publisher": "",
+    "published": "",
+    "accessed": "2026-12-11",
+    "url": "https://getdx.com/report/ai-assisted-engineering-q4-impact-report/"
+  },
+  {
+    "id": "uxtools-handoff",
+    "authors": "UX Tools",
+    "title": "Vibe Coding and UX Design: The Handoff Is Dead, Now What?",
+    "container": "UX Tools",
+    "publisher": "",
+    "published": "2026-05-22",
+    "accessed": "2026-09-02",
+    "url": "https://ux.tools/blog/vibe-coding-ux-design-handoff/"
+  },
+  {
+    "id": "veracode-genai-code-security",
+    "authors": "",
+    "title": "We Asked 100+ AI Models to Write Code. Here's How Many Failed Security Tests.",
+    "container": "Veracode",
+    "publisher": "",
+    "published": "2025-07-30",
+    "accessed": "2026-10-08",
+    "url": "https://www.veracode.com/blog/genai-code-security-report/"
+  },
+  {
+    "id": "vibesecurity-scanner",
+    "authors": "",
+    "title": "Vibe Coding Vulnerability Scanner: AI-Powered Security for Modern Development",
+    "container": "VibeSecurity",
+    "publisher": "",
+    "published": "",
+    "accessed": "2026-10-08",
+    "url": "https://vibesecurity.net/"
+  },
+  {
+    "id": "wikipedia-vibe-coding",
+    "authors": "",
+    "title": "Vibe Coding",
+    "container": "Wikipedia",
+    "publisher": "",
+    "published": "2026-08-31",
+    "accessed": "2026-09-02",
+    "url": "https://en.wikipedia.org/w/index.php?title=Vibe_coding&oldid=1372441984"
+  },
+  {
+    "id": "awesome-vibe-security",
+    "authors": "Vibe Security Academy",
+    "title": "vibsecurity/Awesome-Vibe-Security",
+    "container": "",
+    "publisher": "GitHub",
+    "published": "2026-08-22",
+    "accessed": "2026-10-08",
+    "url": "https://github.com/vibsecurity/Awesome-Vibe-Security"
+  },
+  {
+    "id": "villela-2026",
+    "authors": "Adriana Villela",
+    "title": "My Thoughts on Vibe Coding Have Evolved",
+    "container": "Women in Technology",
+    "publisher": "",
+    "published": "2026-03-08",
+    "accessed": "2026-09-10",
+    "url": "https://medium.com/womenintechnology/my-thoughts-on-vibe-coding-have-evolved-7912d2df0300"
+  },
+  {
+    "id": "ibm-secure-coding",
+    "authors": "",
+    "title": "What Is Secure Coding?",
+    "container": "",
+    "publisher": "IBM",
+    "published": "2026-03-17",
+    "accessed": "2026-10-08",
+    "url": "https://www.ibm.com/think/topics/secure-coding"
+  },
+  {
+    "id": "ibm-vibe-coding",
+    "authors": "",
+    "title": "What Is Vibe Coding?",
+    "container": "",
+    "publisher": "IBM",
+    "published": "2025-04-08",
+    "accessed": "2026-10-08",
+    "url": "https://www.ibm.com/think/topics/vibe-coding"
+  },
+  {
+    "id": "williams-2026",
+    "authors": "Trevoir Williams",
+    "title": "Application Security Essentials for Vibe Coders",
+    "container": "",
+    "publisher": "Packt Publishing",
+    "published": "2026",
+    "accessed": "",
+    "url": "https://www.worldcat.org/oclc/1606239036",
+    "catalog": true
+  }
+]

@@ -10,41 +10,365 @@
            minimum-scale=1.0">
      <meta http-equiv="X-UA-Compatible" 
            content="ie=edge">
-     <title>Kylie's First 11ty Project!</title>
+     <title>Is Vibe Code Secure?</title>
+     <meta name="description" content="A guide to security risks when AI generating code">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
      <link rel="stylesheet" href="css/style.css">
+     <script src="https://kit.fontawesome.com/a9792f4538.js" crossorigin="anonymous"></script>
      <script type="module" src="js/is-land.js"></script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="/lasky_11tyExperiment/">Home</a>
+      <a href="/gallery-auto">Gallery</a>
+      <a href="/three">3D Demo</a>
+    </nav>
+  </div>
+</header>
+    <main id="main-content" class="page-shell">
+      
+
+<div class="guide-layout" id="top">
+  <h1>Is Vibe Code Secure?</h1>
+
+  <nav class="guide-nav" aria-label="Guide sections">
+    <span class="guide-nav-title">On this page</span>
+    <ul>
+    
+      <li><a href="#1-what-is-vibe-code">1. What is Vibe Code?</a></li>
+    
+      <li><a href="#2-debunking-vibe-safety">2. Debunking Vibe Safety</a></li>
+    
+      <li><a href="#3-common-vibe-dangers">3. Common Vibe Dangers</a></li>
+    
+      <li><a href="#4-why-vibe-security-matters">4. Why Vibe Security Matters</a></li>
+    
+      <li><a href="#5-if-you-re-new">5. If You&#39;re New</a></li>
+    
+      <li><a href="#6-checklist">6. Checklist</a></li>
+    
+      <li><a href="#7-further-learning">7. Further Learning</a></li>
+    
+      <li><a href="#8-library-of-sources">8. Library of Sources</a></li>
+    
+    </ul>
+  </nav>
+
+  
+  <section class="guide-section" id="1-what-is-vibe-code">
+    <h2>1. What is Vibe Code?</h2>
+    
+    <figure>
+      <img src="img/introHero_MaksimKabakou.jpeg" alt="A row of blue locked locks with a larger red lock in between them that is unlocked.">
+      
+      <figcaption>Photo by Maksim Kabakou, via Adobe Stock</figcaption>
+      
+    </figure>
+    
+    <h3>How to use this guide</h3>
+<p>Pick the path that best fits your knowledge of vibe coding:</p>
+<ul>
+<li><strong>I’ve never heard of vibe coding:</strong> read Sections 1–5, and the checklist in Section 6.</li>
+<li><strong>I’m a beginner who has tried it:</strong> read Sections 3, 4 and 6.</li>
+<li><strong>I vibe code regularly:</strong> skip to Sections 3, 6 and 7.</li>
+</ul>
+<p>The main idea of this guide is simple: AI-generated code is built to work, not to be secure, and security is usually only included <strong>when you ask for it</strong>.</p>
+<hr>
+<p>Vibe coding is a trendy way of building software in which you describe what you want in everyday language and an AI model writes the code for you. Instead of typing every line, you give instructions, review what the AI produced, and keep asking for changes until the code does what you want.</p>
+<p>The term was coined in February 2025 by computer scientist Andrej Karpathy <span class="citation">^Wikipedia.org</span>. The “vibe” part of this coding method is referring to the trend of people often accepting the AI’s output without carefully reading and reviewing it to test if the result is not only functional but good.</p>
+<p>This has opened software creation to people with no programming background. A beginner can now build a working website or mobile app in an afternoon <span class="citation">^Sharon Hafuta, WIX.com</span>. While it is exciting that you no longer need to dedicate time to learning code to get something functional, the lack of foundational knowledge on how the code works leads to a lot of security risks for the developer and users. More people are launching software without the training to notice what is missing.</p>
+<p><a class="shoutout" href="https://www.wix.com/blog/how-to-vibe-code-a-website"><i class="fa-solid fa-star"></i> The Wix team has a great 9-step beginner's guide to vibe coding a website, if you want to see what a first vibe project looks like to get more background into how vibe code works</a></p>
+
+  </section>
+  
+  <section class="guide-section" id="2-debunking-vibe-safety">
+    <h2>2. Debunking Vibe Safety</h2>
+    
+    <p>Vibe coded websites can look as professionally coded as expensive regularly maintained websites, but most vibe coders only focus on the outward appearance and functionality of the website with their prompts therefore their sites are full of hidden vulnerabilities.</p>
+<p>The AI is only optimizing the specific thing you asked for, such as a login page, a booking form, or a dashboard. Unless you also ask for security, protections like proper identity checks and access rules may be missing, and nothing within your code editor or browser will tell you, hey this software is dangerous to launch!</p>
+<p>Security researchers describe AI-written code as a rough draft that needs professional review or, at the very least, thorough testing before real people rely on it <span class="citation">^Kaminsky, kaspersky.com</span>. As AI-generated code becomes a larger portion of real codebases to the point that 22% of merged code on GitHub is AI-generated <span class="citation">^getdx.com</span>, the overall number of vulnerabilities is rising due to the new speed at which software can be pumped out with AI. For one studied repository their security findings jumped to <strong>over 10,000 new security risks per month</strong> after they introduced AI assistants into their development team spanning every category of risk an application can face, open-source dependencies, insecure coding patterns, exposed secrets, and cloud misconfigurations. <span class="citation">^Nussbaum, apiiro.com</span></p>
+<figure><img src="img/apiiroRiskGraph.png" alt="A line graph with a blue line representing PRs that stays relatively straight and a red line representing risks dramatically increasing after AI coding assistants are introduced."/>
+<figcaption>Graph by apiiro.com</figcaption></figure>
+<p>While the rate of common vulnerabilities is skyrocketing, there are also new kinds of problems too. Attackers have started attempting to infect AI reliant open-source files, embedding malicious instructions in the form of hidden Unicode characters that are nearly impossible for a human to detect. Once the infected file is accepted into the project all code generated after will introduce more vulnerabilities in attempt to create a “backdoor” for the attacker to later exploit. <span class="citation">^Bergmann, ibm.com</span></p>
+<p>Veracode has a strong report on the rate of security risks after prompting 100+ AI models to write code. Their evaluation concluded <strong>45% of the code samples failed security tests</strong> and introduced new security vulnerabilities into the code. Java code was often the language that failed the most at a rate of 72% following by C# at 45%, Javascript at 43%, and Python at 38%. They noted that even though LLMs are getting better at writing functional or syntactically correct code, they were not getting better at writing <em>secure</em> code. This lack of improvement remained stagnant even when changing to larger sized models or more sophisticated prompting modes. “Smarter” AIs did not lead to safer more secure code. <span class="citation">^Wessling, Vercaode.com</span></p>
+<figure><img src="img/veracodeSecurityPassRates.png" alt="Multiline graph showing how the coding languages, Python, Javascript, Csharp, and Java have low security pass rates."/>
+<figcaption>Graph by veracode.com</figcaption></figure>
+<p><a class="shoutout" href="https://www.databricks.com/blog/passing-security-vibe-check-dangers-vibe-coding"><i class="fa-solid fa-star"></i> Shout-out to the Databricks team for sharing real examples from their own team, showcasing how vibe coding creates serious vulnerabilities, and paring them with prompt practices that help secure your projects.</a></p>
+<p><a class="shoutout" href="https://www.ibm.com/think/insights/vibe-coding-security-risks"><i class="fa-solid fa-star"></i> Dave Bergmann at IBM dives into why security problems in AI-written code are not expected even when you know the security basics explaining why these new code insecurities need to be addressed</a></p>
+
+  </section>
+  
+  <section class="guide-section" id="3-common-vibe-dangers">
+    <h2>3. Common Vibe Dangers</h2>
+    
+    <table>
+<thead>
+<tr>
+<th style="text-align:left">Danger</th>
+<th style="text-align:left">What it means</th>
+<th style="text-align:left">Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Missing authentication</strong></td>
+<td style="text-align:left">The app doesn’t properly check who a user is</td>
+<td style="text-align:left">Strangers can reach areas meant for logged-in users</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Weak access control</strong></td>
+<td style="text-align:left">The app doesn’t check what each user is allowed to see or do</td>
+<td style="text-align:left">One customer might see another customer’s data</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Secrets in the code</strong></td>
+<td style="text-align:left">Passwords or access keys are written directly into the source</td>
+<td style="text-align:left">Anyone who sees the code can use them</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Insecure use of outside services</strong></td>
+<td style="text-align:left">The app connects to other services (APIs) unsafely</td>
+<td style="text-align:left">Data can leak or be manipulated in transit</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Risky dependencies</strong></td>
+<td style="text-align:left">The AI pulls in third-party packages you never reviewed</td>
+<td style="text-align:left">You inherit whatever flaws those packages have</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Legacy exploits</strong></td>
+<td style="text-align:left">AI models are trained on old code practices re-introducing classic vulnerabilities</td>
+<td style="text-align:left">Attackers already know how to bypass these vulnerabilities</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>AI hallucinations</strong></td>
+<td style="text-align:left">AIs are prone to generating non-existent dependencies</td>
+<td style="text-align:left">Attackers know to look out for these fake packages that less knowledgable coders wouldn't catch</td>
+</tr>
+</tbody>
+</table>
+<p><a class="shoutout" href="https://www.ibm.com/think/insights/vibe-coding-security-risks"><i class="fa-solid fa-star"></i> Dave Bergmann at IBM dives into why security problems in AI-written code are not expected even when you know the security basics explaining why these new code insecurities need to be addressed</a></p>
+
+  </section>
+  
+  <section class="guide-section" id="4-why-vibe-security-matters">
+    <h2>4. Why Vibe Security Matters</h2>
+    
+    <p>Vibe coding is spreading quickly beyond professional developers to small businesses, students, and hobbiest all of which have varying levels of knowledge around the code languages needed to build their dream project. Often these new builders are the least likely to know what a security review involves or think to advocate for security in their prompts and when their project does launch it can be a quick easy target for attackers.</p>
+<p>The combination of desiring to build your dream project without the knowledge to do it without AI assistance raises the risks for everyone who uses their vibe coded site. It becomes dangerous for users whose data is stored in these sites/apps, businesses that deploy them, and the developers themselves. Even experts who are enthusiastic about AI-assisted coding warn that the speed of development coming from AI assistance can mean more poorly tested code and insecure dependencies. <span class="citation">^Wilson, O’Reilly</span></p>
+<p>Even with large groups of people and coders voting against the usage of AI assistance to the point of boy-cotting GitHub, the largest developer platform for hosting code, there is no slowing down the trend of depending on AI to help with bug fixes, speeding up workflows, and implementing pieces of code that you do not fully understand. AI-generated code is unlikely to ever become unpopular therefore it is important to learn how to make it safer before you ever start working with it for personal use, educational reasons, or if your employer highly recommends assistance.</p>
+<p><a class="shoutout" href="https://www.ibm.com/think/insights/vibe-coding-security-risks"><i class="fa-solid fa-star"></i> Steve Yegge joined Ben Lorica at O'Reilly for a live conversation on building secure code in the age of vibe coding. It's a good listen if you want an opinion that is not just trying to scare you off</a></p>
+<!--future me consider adding in a reference to a vibe site that did get user info leaked-->
+  </section>
+  
+  <section class="guide-section" id="5-if-you-re-new">
+    <h2>5. If You&#39;re New</h2>
+    
+    <p>You don’t need to become a security expert overnight, but a few habits to use anytime you get AI assistance with code can go a long way to protecting ourself and your users.</p>
+<ul>
+<li>Know when not to use it. Be cautious about using a vibe code for anything involving real customer data, payments, or private information until someone knowledgeable with non-vibe coded website experience has reviewed it.</li>
+<li>Ask for security within prompts. Tell the AI to include login checks, to protect user data, and to keep passwords and keys out of the code. <span class="citation">^Kaminsky, kaspersky.com</span></li>
+<li>Keep it small. Build one small feature at a time rather than a whole app in one go, so there is less to check all at once. Going too big too fast can lead to paragraphs of code that become impossible to separate from each other.</li>
+<li>Get a second pair of eyes. Ask someone with technical experience to look at the result or run it through an automated scanner (see Section 6).</li>
+<li>Treat security as a continuous task. Re-check after every update or change to the code. Security is not a one and done feature. <span class="citation">^Kaminsky, kaspersky.com</span></li>
+<li>Learn the basics, and take it at your own pace.
+<ul>
+<li><a href="https://www.ibm.com/think/topics/secure-coding">IBM has a detailed explaination on secure coding</a></li>
+<li><a href="https://www.w3schools.com/">W3Schools is a reliable platform for learning code through reading and quizzes</a></li>
+<li>Youtube.com has tons of teachers for all forms of code for visual learners</li>
+<li>LinkedIn Learning <em>while pay to access</em> is also great for those who like videos with quizzes</li>
+</ul>
+</li>
+</ul>
+<p><a class="shoutout" href="https://www.kaspersky.com/blog/safer-vibe-coding-2026/55677/"><i class="fa-solid fa-star"></i> The team at Kaspersky created a small-buisness focused guide for non-techy creators and very small teams, including configuration and prompting tips.</a></p>
+
+  </section>
+  
+  <section class="guide-section" id="6-checklist">
+    <h2>6. Checklist</h2>
+    
+    <p>Security focused prompting practices can reduce risk. Remember to always verify, don’t trust what an AI has generated.</p>
+<p>The VIBE Framework: A Practical Model for Secure AI Development, created by <a href="https://www.securityjourney.com/post/secure-vibe-coding-how-to-use-ai-to-write-code-without-shipping-vulnerabilities">Security Journey</a> is my favorite checklist that I have run into since they focus these easy to forget tasks into a memorable acronym VIBE.</p>
+<h3>V = Vision</h3>
+<p><em>Defining what &quot;success&quot; looks like before AI generates anything.</em></p>
+<p>This includes:</p>
+<ul>
+<li>The desired behavior</li>
+<li>The expected outcomes</li>
+<li>What must not break</li>
+<li>What constraints must be honored
+Secure vibe coding is not: &quot;Let's start prompting and see where we end up.&quot; It's: &quot;We know where we need to end, and we'll build toward that outcome.&quot;</li>
+</ul>
+<h3>I = Interfaces</h3>
+<p><em>Defining trust boundaries and system constraints up front-and forcing AI to work within them.</em></p>
+<p>That can include:</p>
+<ul>
+<li>Repository-level constraints (which files AI can touch)</li>
+<li>Architectural boundaries (what services can call what)</li>
+<li>Rules for data access and authentication</li>
+<li>Explicit &quot;do not modify&quot; zones
+It should be a layered approach with gates, so the AI clearly understands:</li>
+<li>Where it is allowed to work</li>
+<li>Where it must not work</li>
+<li>What it can't change without human approval</li>
+</ul>
+<p>A secure interface constraint should be: Do not add third-party libraries unless explicitly recommended and approved. This prevents hidden risk from unvetted packages entering your build because an AI thought it was &quot;the easiest way.</p>
+<h3>B = Build Loops</h3>
+<p><em>The steps your team follows to ship software-and secure vibe coding requires a loop that includes validation.</em></p>
+<p>A secure AI build loop looks like:</p>
+<ul>
+<li>Clarify what you want</li>
+<li>Generate the code</li>
+<li>Review the code</li>
+<li>Test the code</li>
+<li>Ship the code
+The key idea: We are not doing &quot;generate to push.&quot;</li>
+</ul>
+<p>AI doesn't remove the need for review and testing. <strong>It increases the need for them.</strong></p>
+<p>Secure teams should:</p>
+<ul>
+<li>Review generated code before anything else</li>
+<li>Generate and review tests as part of the process</li>
+<li>Validate behavior before shipping</li>
+</ul>
+<h3>E = Enforcement</h3>
+<p><em>How you ensure AI actually follows the rules you set.</em></p>
+<p>This includes two layers:</p>
+<ol>
+<li>
+<p>Use Existing Security Tooling</p>
+<ul>
+<li>Run the same controls you already rely on for human-written code:
+<ul>
+<li>SAST</li>
+<li>Dependency scanning</li>
+<li>Secrets scanning</li>
+<li>Other security checks in CI/CD</li>
+<li>AI should be held to the same standards as developers.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>Add Guardrails for AI-Generated Code</p>
+<ul>
+<li>Secure vibe coding also benefits from visibility and process controls, such as:
+<ul>
+<li>PR labels that indicate AI-generated code is present</li>
+<li>Tags or annotations in code blocks</li>
+<li>Checklists that confirm required steps were followed</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p>For example:</p>
+<ul>
+<li>Did you do a quick threat model for a critical feature?</li>
+<li>Did you evaluate risk and trust boundaries?</li>
+<li>Did you review the code and tests before production?
+Enforcement is what makes secure AI development repeatable across teams.</li>
+</ul>
+<!-- before final submission make this more my own words not just a direct copy -->
+  </section>
+  
+  <section class="guide-section" id="7-further-learning">
+    <h2>7. Further Learning</h2>
+    
+    <h3>For curated tools and training</h3>
+<p><a class="shoutout" href="https://github.com/vibsecurity/Awesome-Vibe-Security"><i class="fa-solid fa-star"></i> The Vibe Security Academy runs Awesome-Vibe-Security on GitHub providing a curated list of tools, training, and resources for securing AI-generated code! Worthy of a bookmark if you want to keep exploring.</a></p>
+<p><a class="shoutout" href="LINK"><i class="fa-solid fa-star"></i> ..more to be added</a></p>
+<h3>For interesting reads</h3>
+<p><a class="shoutout" href="https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"><i class="fa-solid fa-star"></i> Thanks to Solobillions for putting eight scanners head to head. Their article acts as a guide to which one you should try first.</a></p>
+<p><a class="shoutout" href="LINK"><i class="fa-solid fa-star"></i> ..more to be added</a></p>
+<!-- add more before final submission!! -->
+<p>I hope this guide could be of entertainment or help to those who are interested in, use, or even hate vibe code. When I started this guide I definitely expected it to be more doom and gloom, but as I read further into my resources I learned that the security flaws AI assisted and generated code produce are <strong>huge</strong> problems but they have solutions. As we progress more and more global usage and understanding of how to use AI we will definitely see more ways to increase the base level of security.</p>
+<p>In my conclusion, no code with purposes to store user information, sell products, or have some data for attackers to gain from should ever go from prompt to publish. We should encourage AI assitance training and education so that code production can be easier on those with the knowledge on how to fix AI mistakes. Before writing this guide I did struggle to find a &quot;one-stop-shop&quot; for this topic and though my guide is still not deep enough into the topic, I want it to be inspiration for more talented writers to take and make perfect.</p>
+<!-- future me!! add more images -->
+  </section>
+  
+  <section class="guide-section" id="8-library-of-sources">
+    <h2>8. Library of Sources</h2>
+    
+    <p>Highly recommend reading from these publishers and authors, they were incredibly insightful into my own knowledge of this topic and just how easy it is to forget to include security with AI assistance.</p>
+<p>You can also find my entire source collection on Zotero <a href="https://www.zotero.org/groups/6656794/vibevsfunction">with this link</a></p>
+<div class="references">
+<ul>
+<li><a id="apiiro-4x-velocity"></a><a href="https://apiiro.com/blog/4x-velocity-10x-vulnerabilities-ai-coding-assistants-are-shipping-more-risks">4x Velocity, 10x Vulnerabilities: AI Coding Assistants Are Shipping More Risks</a>. Accessed 2026-12-09.</li>
+<li><a id="barin-2025"></a>Cristian Doru Barin. <a href="https://www.worldcat.org/oclc/1530940838">Vibe Coding with Windsurf: Web Design with No Code for Beginners</a>. Packt Publishing. 2025.</li>
+<li><a id="bergmann-ibm-2026"></a>Dave Bergmann. <a href="https://www.ibm.com/think/insights/vibe-coding-security-risks">Vibe Coding Security Risks Aren't Like Ordinary Security Risks</a>. IBM. 2026-06-18. Accessed 2026-09-02.</li>
+<li><a id="delgado-nurbak-2026"></a>Fabian Delgado. <a href="https://nurbak.com/en/blog/vibe-coding-security/">Is Vibe Coding Bad? Security Risks &amp; Checklist (2026)</a>. <em>Nurbak</em>. 2026-06-22. Accessed 2026-10-08.</li>
+<li><a id="devto-hidden-dangers"></a><a href="https://dev.to/pachilo/the-hidden-dangers-of-vibe-coding-3ifi">The Hidden Dangers of Vibe Coding</a>. <em>DEV Community</em>. 2025-03-19. Accessed 2026-09-02.</li>
+<li><a id="wix-vibe-code-website"></a><a href="https://www.wix.com/blog/how-to-vibe-code-a-website">How to Vibe Code a Website: 9-Step Beginner's Guide</a>. Accessed 2026-09-02.</li>
+<li><a id="devto-security-scanners"></a><a href="https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k">I Tested Every Vibe Coding Security Scanner (2026). Here's What Actually Works.</a>. <em>DEV Community</em>. 2026-03-24. Accessed 2026-10-08.</li>
+<li><a id="kaspersky-safer-vibe-coding"></a><a href="https://www.kaspersky.com/blog/safer-vibe-coding-2026/55677/">A Practical Guide to Secure Vibe-Coding for Small Businesses</a>. Kaspersky. 2026-04-28. Accessed 2026-09-10.</li>
+<li><a id="kim-yegge-amodei-2025"></a>Gene Kim, Steve Yegge, and Dario Amodei. <a href="https://www.worldcat.org/oclc/1531987508">Vibe Coding: Building Production-Grade Software with GenAI, Chat, Agents, and Beyond</a>. IT Revolution. 2025.</li>
+<li><a id="kshetri-voas-2026"></a>Nir Kshetri and Jeffrey Voas. <a href="https://www.computer.org/csdl/magazine/co/2026/03/11404330/2egupD6sL1C">Is Vibe Coding the Future of Software?</a>. Accessed 2026-09-10.</li>
+<li><a id="kuligin-2026"></a>Leonid Kuligin. <a href="https://www.worldcat.org/oclc/1578999611">Architecting Generative AI Applications: Build, Deploy, and Scale Production-Ready Generative AI Systems with LLMOps Best Practices</a>. Packt Publishing. 2026.</li>
+<li><a id="lorica-yegge-2025"></a>Ben Lorica and Steve Yegge. <a href="https://www.worldcat.org/oclc/1514302554">Generative AI in the Real World: Vibe Coding with Steve Yegge</a>. O'Reilly Media. 2025.</li>
+<li><a id="newman-wired-2025"></a>Lily Hay Newman. <a href="https://www.wired.com/story/vibe-coding-is-the-new-open-source/">Vibe Coding Is the New Open Source—in the Worst Way Possible</a>. <em>Wired</em>. 2025-10-06. Accessed 2026-09-02.</li>
+<li><a id="oreilly-wilson-2025"></a>Tim O'Reilly and Steve Wilson. <a href="https://www.worldcat.org/oclc/1523102696">Building Secure Code in the Age of Vibe Coding: Steve Wilson Live with Tim O'Reilly</a>. O'Reilly Media. 2025.</li>
+<li><a id="osmani-2025"></a>Addy Osmani. <a href="https://www.worldcat.org/oclc/1533704936">Beyond Vibe Coding</a>. O'Reilly Media. 2025.</li>
+<li><a id="ox-security-62-percent"></a>OX Security. <a href="https://www.ox.security/blog/vibe-coding-security/">Vibe Coding Security: Why 62% of AI-Generated Code Ships with Vulnerabilities</a>. <em>OX Security</em>. 2026-05-27. Accessed 2026-09-10.</li>
+<li><a id="databricks-vibe-check"></a><a href="https://www.databricks.com/blog/passing-security-vibe-check-dangers-vibe-coding">Passing the Security Vibe Check: The Dangers of Vibe Coding</a>. <em>Databricks</em>. 2025-08-12. Accessed 2026-09-10.</li>
+<li><a id="securityjourney-secure-vibe-coding"></a><a href="https://www.securityjourney.com/post/secure-vibe-coding-how-to-use-ai-to-write-code-without-shipping-vulnerabilities">Secure Vibe Coding: Ship Fast Without the Security Risks</a>. 2026-02-18. Accessed 2026-09-10.</li>
+<li><a id="dx-ai-impact-q4"></a><a href="https://getdx.com/report/ai-assisted-engineering-q4-impact-report/">State of AI Impact in Engineering: Q4 Report</a>. Accessed 2026-12-11.</li>
+<li><a id="uxtools-handoff"></a>UX Tools. <a href="https://ux.tools/blog/vibe-coding-ux-design-handoff/">Vibe Coding and UX Design: The Handoff Is Dead, Now What?</a>. <em>UX Tools</em>. 2026-05-22. Accessed 2026-09-02.</li>
+<li><a id="veracode-genai-code-security"></a><a href="https://www.veracode.com/blog/genai-code-security-report/">We Asked 100+ AI Models to Write Code. Here's How Many Failed Security Tests.</a>. <em>Veracode</em>. 2025-07-30. Accessed 2026-10-08.</li>
+<li><a id="vibesecurity-scanner"></a><a href="https://vibesecurity.net/">Vibe Coding Vulnerability Scanner: AI-Powered Security for Modern Development</a>. <em>VibeSecurity</em>. Accessed 2026-10-08.</li>
+<li><a id="wikipedia-vibe-coding"></a><a href="https://en.wikipedia.org/w/index.php?title=Vibe_coding&amp;oldid=1372441984">Vibe Coding</a>. <em>Wikipedia</em>. 2026-08-31. Accessed 2026-09-02.</li>
+<li><a id="awesome-vibe-security"></a>Vibe Security Academy. <a href="https://github.com/vibsecurity/Awesome-Vibe-Security">vibsecurity/Awesome-Vibe-Security</a>. GitHub. 2026-08-22. Accessed 2026-10-08.</li>
+<li><a id="villela-2026"></a>Adriana Villela. <a href="https://medium.com/womenintechnology/my-thoughts-on-vibe-coding-have-evolved-7912d2df0300">My Thoughts on Vibe Coding Have Evolved</a>. <em>Women in Technology</em>. 2026-03-08. Accessed 2026-09-10.</li>
+<li><a id="ibm-secure-coding"></a><a href="https://www.ibm.com/think/topics/secure-coding">What Is Secure Coding?</a>. IBM. 2026-03-17. Accessed 2026-10-08.</li>
+<li><a id="ibm-vibe-coding"></a><a href="https://www.ibm.com/think/topics/vibe-coding">What Is Vibe Coding?</a>. IBM. 2025-04-08. Accessed 2026-10-08.</li>
+<li><a id="williams-2026"></a>Trevoir Williams. <a href="https://www.worldcat.org/oclc/1606239036">Application Security Essentials for Vibe Coders</a>. Packt Publishing. 2026.</li>
+</ul>
+</div>
+  </section>
+  
+</div>
+    </main>
+    <footer class="site-footer">
+  <div class="footer-meta">
+    <div>
+    <span class="footerbrand">
+    <a href="https://github.com/kal6436/lasky_11tyExperiment"><i class="fab fa-github"></i> See code on GitHub</a>
+  </span>
+  <span>
+      <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"></a>
+    </span>
+    </div>
+    <div><span><strong>Page last updated:</strong>
+      
+        <time class="fmt-date" datetime="2026-10-29T15:52:27-04:00">2026-10-29T15:52:27-04:00</time>
+      
+    </span>
+    <span><strong>Site last built:</strong>
+      <time class="fmt-date" datetime="2026-12-11T05:22:46.465Z">2026-12-11T05:22:46.465Z</time>
+    </span>
+    </div>
     
 
-    <h1>This is my h1 title!</h1>
-<h2>Here is a poem I found</h2>
-<p>The trees are aglow<br>
-Bathed in soft morning light<br>
-Their fresh leaves glisten<br></p>
+  </div>
 
-
-    <strong>Page last updated:</strong>
-
-  <time class="fmt-date" datetime="2026-10-29T12:54:50-04:00">2026-10-29T12:54:50-04:00</time>
-
-&middot;
-<strong>Site last built:</strong>
-<time class="fmt-date" datetime="2026-12-09T06:03:31.259Z">2026-12-09T06:03:31.259Z</time>
-
-<is-land on:visible>
-  <template data-island>
-    <script type="module">
-      const fmt = new Intl.DateTimeFormat(undefined, {
-        dateStyle: "medium",
-        timeStyle: "short"
-      });
-      document.querySelectorAll("time.fmt-date").forEach((el) => {
-        el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
-      });
-    </script>
-  </template>
-</is-land>
-    
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+</footer>
 </body>
 </html>

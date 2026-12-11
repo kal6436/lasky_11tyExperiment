@@ -1,14 +1,15 @@
 ---
-title: My Tech Issue Guide
+title: Is Vibe Code Secure?
 layout: base.njk
-permalink: guide.html
+permalink: index.html
 ---
 {% set sections = collections.section | sort(false, false, "data.order") %}
 
-<main>
+<div class="guide-layout" id="top">
   <h1>{{ title }}</h1>
 
-  <nav aria-label="Guide sections">
+  <nav class="guide-nav" aria-label="Guide sections">
+    <span class="guide-nav-title">On this page</span>
     <ul>
     {% for section in sections %}
       <li><a href="#{{ section.data.title | slugify }}">{{ section.data.title }}</a></li>
@@ -17,7 +18,7 @@ permalink: guide.html
   </nav>
 
   {% for section in sections %}
-  <section id="{{ section.data.title | slugify }}">
+  <section class="guide-section" id="{{ section.data.title | slugify }}">
     <h2>{{ section.data.title }}</h2>
     {% if section.data.image %}
     <figure>
@@ -30,4 +31,4 @@ permalink: guide.html
     {{ section.templateContent | safe }}
   </section>
   {% endfor %}
-</main>
+</div>

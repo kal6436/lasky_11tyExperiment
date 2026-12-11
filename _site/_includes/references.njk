@@ -1,0 +1,15 @@
+<section class="references">
+  <h2>References</h2>
+  <ul>
+  {% for ref in reference %}
+    <li id="{{ ref.id }}">
+      {% if ref.authors %}{{ ref.authors }}. {% endif %}
+      <a href="{{ ref.url }}">{{ ref.title }}</a>.
+      {% if ref.container %}<em>{{ ref.container }}</em>. {% endif %}
+      {% if ref.publisher %}{{ ref.publisher }}. {% endif %}
+      {% if ref.published %}{{ ref.published }}. {% endif %}
+      {% if ref.accessed and not ref.catalog %}Accessed {{ ref.accessed }}.{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
